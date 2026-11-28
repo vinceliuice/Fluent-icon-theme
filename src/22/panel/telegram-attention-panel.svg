@@ -1,11 +1,11 @@
 <svg width="22" height="22" xmlns="http://www.w3.org/2000/svg">
- <defs>
-  <style id="current-color-scheme" type="text/css">
-   .ColorScheme-Text { color:#dedede; } .ColorScheme-Highlight { color:#4285f4; }
+<defs>
+<style id="current-color-scheme" type="text/css">
+   .ColorScheme-Text { color:#dfdfdf; } .ColorScheme-Highlight { color:#4285f4; }
   </style>
- </defs>
+</defs>
 <g transform="translate(3 3)">
-<path d="M15.375 1.258a.874.874 0 00-.467.089L.747 6.839c-.97.39-.96.935-.174 1.172l3.633 1.144 8.414-5.34c.4-.245.758-.113.464.156l-6.817 6.186-.195 1.611-.987-3.166-.875.556c.428 1.36.846 2.72 1.282 4.08.134.364.485.464.793.47.464.015 1.243-.633 1.243-.633l1.25-1.056 3.42 2.543c.677.375 1.166.18 1.336-.634l2.411-11.43c.184-.744-.12-1.187-.556-1.237m-8.187 9.586l.758.56-.92.779.158-1.339" class="ColorScheme-Text" fill="currentColor"/>
-<circle cx="2" cy="14" r="2" fill="#4285f4"/>
+<path d="M15.375 1.258a0.874.874 0 00-0.467.089L0.747 6.839c-0.97.39-0.96.935-0.174 1.172l3.633 1.144 8.414-5.34c0.4-0.245.758-0.113.464.156l-6.817 6.186-0.195 1.611-0.987-3.166-0.875.556c0.428 1.36.846 2.72 1.282 4.08.134.364.485.464.793.47.464.015 1.243-0.633 1.243-0.633l1.25-1.056 3.42 2.543c0.677.375 1.166.18 1.336-0.634l2.411-11.43c0.184-0.744-0.12-1.187-0.556-1.237m-8.187 9.586l0.758.56-0.92.779.158-1.339" class="ColorScheme-Text" style="fill:currentColor"/>
+<circle cx="2" cy="14" r="2" style="fill:currentColor" class="ColorScheme-Highlight"/>
 </g>
 </svg>

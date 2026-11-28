@@ -1,6 +1,10 @@
-<?xml version="1.0" encoding="UTF-8"?>
 <svg width="16" height="16" version="1.1" xmlns="http://www.w3.org/2000/svg">
- <path d="m6 4v9h5.625a4.375 4.5 0 0 0 4.375-4.5 4.375 4.5 0 0 0-4.375-4.5z" fill="#ececec" stroke-width=".63387"/>
- <circle cx="6" cy="7" r="6" fill="#ececec" stroke-width=".6"/>
- <rect x="8" y="14" width="1" height="2" ry=".5" fill="#2196f3" stroke-width=".5"/>
+<defs>
+<style id="current-color-scheme" type="text/css">
+   .ColorScheme-Text { color:#dfdfdf; } .ColorScheme-Highlight { color:#4285f4; } .ColorScheme-NeutralText { color:#ff9800; } .ColorScheme-PositiveText { color:#4caf50; } .ColorScheme-NegativeText { color:#f44336; }
+</style>
+</defs>
+<path d="m6 4v9h5.625a4.375 4.5 0 0 0 4.375-4.5 4.375 4.5 0 0 0-4.375-4.5z" style="fill:#ececec"/>
+<circle cx="6" cy="7" r="6" style="fill:#ececec"/>
+<rect x="8" y="14" width="1" height="2" ry=".5" style="fill:#2196f3"/>
 </svg>
